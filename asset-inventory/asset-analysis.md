@@ -156,3 +156,40 @@ testing process.
 
 All unverified environment details must be confirmed
 before conducting security assessments.
+
+
+
+## 10. Asset Verification Status
+
+The following table separates information supplied in the authorized inventory from details that still require verification.
+
+| Verification Item | LAB-01 | LAB-02 |
+|---|---|---|
+| Asset identified | Confirmed | Confirmed |
+| Assigned address | 127.0.0.1:8080 | 192.168.56.20 |
+| Owner | RabTech Lab (inventory) | RabTech Lab (inventory) |
+| Actual service availability | Not verified | Not verified |
+| Operating system | Not provided | Not provided |
+| Actual user accounts | Not verified | Not verified |
+| Authentication configuration | Not verified | Not verified |
+| Stored data | Not verified | Not verified |
+| Network connectivity | Not verified | Not verified |
+
+### Verification Notes
+
+- LAB-01 is listed as a local training web application.
+- LAB-02 is listed as a deliberately vulnerable virtual machine.
+- A VirtualBox Host-only network has been configured on the tester's computer.
+- The LAB-02 virtual machine has not yet been obtained or installed.
+- Actual application services, operating systems, user accounts and permissions must be verified before testing.
+- Written authorization and the approved testing window must be confirmed before conducting security assessments.
+
+### Outstanding Information
+
+1. Obtain the official LAB-02 virtual machine image.
+2. Confirm the LAB-01 application setup instructions.
+3. Identify actual user roles and permissions.
+4. Verify the data stored by each asset.
+5. Confirm written authorization and testing conditions.
+
+**Verification Status:** Documentation prepared; environment verification pending.
