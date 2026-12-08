@@ -76,3 +76,66 @@ Testing Period: 1 month
 Student Approval: Pending
 
 Lab Owner Approval: Pending
+
+
+
+## 10. Testing Methodology
+
+Security assessments will be conducted only on explicitly authorized lab assets.
+
+Permitted activities must be confirmed by the lab owner before testing.
+
+Potential assessment areas include:
+
+- Authentication and access control review.
+- Input validation assessment.
+- Security configuration review.
+- Information disclosure checks.
+- Network service identification within the authorized lab.
+
+No testing activity may violate the restrictions in Section 5.
+
+## 11. Communication Plan
+
+- The student must communicate with the designated lab owner before testing.
+- Unexpected security findings must be reported promptly.
+- System instability must be reported immediately.
+- Testing must remain paused until the lab owner provides further instructions.
+
+Lab Owner Contact: To be provided by RabTech Academy.
+
+## 12. Evidence Retention and Protection
+
+- Store evidence only in approved storage locations.
+- Restrict access to authorized individuals.
+- Do not publish credentials, tokens or sensitive information.
+- Redact sensitive information before sharing screenshots.
+- Follow the retention and deletion period specified by the lab owner.
+
+Evidence Retention Period: Pending lab owner confirmation.
+
+## 13. Testing Limitations
+
+- Testing is limited to LAB-01 and LAB-02.
+- Third-party systems are strictly excluded.
+- Denial-of-service testing is prohibited.
+- Persistence mechanisms are prohibited.
+- Unauthorized outbound traffic is prohibited.
+- Testing outside the approved window is prohibited.
+- No testing may begin without written authorization.
+
+## 14. Authorization Confirmation
+
+Testing Authorization Status: Pending written confirmation.
+
+Approved Testing Start Date: Pending.
+
+Approved Testing End Date: Pending.
+
+Approved Testing Window: Pending.
+
+Lab Owner Approval: Pending.
+
+Student Acknowledgement: Pending.
+
+Testing must not begin until all required approvals and scope details are confirmed.
