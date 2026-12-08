@@ -1,64 +1,35 @@
 
-# CYBERSECURITY LAB EVIDENCE DOCUMENTATION
+# Evidence Documentation
 
-## 1. Project Information
+## Purpose
 
-Project Name: Legal Scope, Asset Inventory & Threat Model
+This folder is intended to maintain documentation and evidence collected during the authorized cybersecurity lab assessment.
 
-Organization: RabTech Academy
+## Evidence Classification
 
-Purpose:
-To maintain proper documentation of evidence collected
-during authorized cybersecurity lab activities.
+Confidential Training Evidence.
 
-## 2. Evidence Collection
+## Evidence Types
 
-The following evidence will be maintained:
+- Screenshots of authorized lab configuration.
+- Lab environment verification records.
+- Security assessment observations.
+- Sanitized findings and reports.
 
-1. Lab environment screenshots.
-2. Asset inventory verification.
-3. Authorization records.
-4. Security testing observations.
-5. STRIDE threat analysis.
-6. Data-flow diagram.
-
-## 3. Evidence Classification
-
-Classification: Confidential Training Evidence.
-
-## 4. Evidence Handling Procedures
+## Evidence Handling Guidelines
 
 - Store evidence securely.
-- Do not expose passwords or authentication tokens.
-- Remove sensitive personal information.
-- Maintain proper file organization.
-- Share only sanitized evidence publicly.
+- Do not expose passwords, tokens, or personal information.
+- Redact sensitive information before sharing.
+- Do not upload confidential information to public repositories.
+- Share evidence only with authorized individuals.
 
-## 5. Evidence Storage
+## Evidence Status
 
-Evidence will be maintained in a secure location.
+Current Status: Lab setup and authorization verification in progress.
 
-Only non-sensitive and sanitized documentation
-will be published in the public GitHub repository.
+No security testing evidence has been collected yet.
 
-## 6. Incident Documentation
+## Important Note
 
-Unexpected security issues must be documented
-and reported to the lab owner.
-
-Testing must stop if the environment becomes unstable
-or an unauthorized system is encountered.
-
-## 7. Evidence Status
-
-Documentation: In progress.
-
-Lab setup verification: Pending.
-
-Security testing evidence: Pending.
-
-## 8. Conclusion
-
-Proper evidence handling ensures accountability,
-security and transparency throughout the
-authorized cybersecurity assessment.
+Evidence collection must follow the approved Rules of Engagement and must not begin before written authorization is obtained.
